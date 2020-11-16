@@ -23,7 +23,7 @@ Here you will find all the resources to maintain and administer this project.
 
 ## The developers:
 * [Amine Stambouli](https://github.com/STAM0283)
-* [Gerald Faure]()
+* [Gerald Faure](https://github.com/grldf)
 * [Justine Hell](https://github.com/justinehell)
 * [Marine Montailler](https://github.com/MarineMontailler)
 * [Pablo Vilella](https://github.com/P-P-P-Pablo)
