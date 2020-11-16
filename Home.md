@@ -25,7 +25,7 @@ Here you will find all the resources to maintain and administer this project.
 * [Justine Hell](https://github.com/justinehell)
 * [Marine Montailler](https://github.com/MarineMontailler)
 * [Pablo Vilella](https://github.com/P-P-P-Pablo)
-* [Seblecaribou](https://github.com/Seblecaribou)
+* [Sébastien Morin](https://github.com/Seblecaribou)
 * [Shanti Mentec](https://github.com/ShivanPaishari)
 
 ***
