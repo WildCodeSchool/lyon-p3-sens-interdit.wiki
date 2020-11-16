@@ -12,7 +12,9 @@ Here you will find all the resources to maintain and administer this project.
  * _images_ (array of objects) contains one or more images to be displayed in the slider
  * _isLoading_ (boolean) determines if ImageCarousel displays the loading placeholder (true) or the images from the API call datas (false)
 
-
+**DisplayTabMenu** : takes 2 props:
+ * image (string) the url for the src of the image
+ * title (string)
 
 
 ### Specifics:
