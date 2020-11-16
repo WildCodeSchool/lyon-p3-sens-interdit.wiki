@@ -1,0 +1,39 @@
+# Sens-Interdits Wiki
+## The website for **Sens-Interdits** festival for performing arts, made with [Gastby JS](https://github.com/gatsbyjs/gatsby) and [Strapi](https://github.com/strapi/strapi).
+Here you will find all the resources to maintain and administer this project.
+
+***
+## The components:
+
+### Globals:
+**ImageCarousel** : takes 4 props: 
+ * _displayed_ (boolean) determines if RedTitleCard is displayed over the slider
+ * _title_ (string)
+ * _images_ (array of objects) contains one or more images to be displayed in the slider
+ * _isLoading_ (boolean) determines if ImageCarousel displays the loading placeholder or the images from the API call datas
+
+
+
+
+### Specifics:
+
+***
+
+## The developers:
+* [Amine Stambouli](https://github.com/STAM0283)
+* [Gerald Faure]()
+* [Justine Hell](https://github.com/justinehell)
+* [Marine Montailler](https://github.com/MarineMontailler)
+* [Pablo Vilella](https://github.com/P-P-P-Pablo)
+* [Seblecaribou](https://github.com/Seblecaribou)
+* [Shanti Mentec](https://github.com/ShivanPaishari)
+
+***
+
+## Dependencies:
+* [Axios](https://www.npmjs.com/package/axios)
+* [Gatsby JS](https://www.gatsbyjs.com/)
+* [react-responsive-carousel](https://www.npmjs.com/package/react-responsive-carousel)
+* [Strapi](https://strapi.io/)
+
+
