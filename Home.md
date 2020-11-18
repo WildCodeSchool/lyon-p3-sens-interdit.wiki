@@ -1,5 +1,5 @@
 # Sens-Interdits Wiki
-## The website for **Sens-Interdits** festival for performing arts, made with [Gastby JS](https://github.com/gatsbyjs/gatsby) and [Strapi](https://github.com/strapi/strapi).
+## The website of the **Sens-Interdits** festival for performing arts, made with [Gastby JS](https://github.com/gatsbyjs/gatsby) and [Strapi](https://github.com/strapi/strapi).
 Here you will find all the resources to maintain and administer this project.
 
 ***
