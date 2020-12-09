@@ -131,6 +131,17 @@ A copy of RedTitleCard in terms of logic, adapted for the spectacle from the Wor
 
 ## Thumbnail 
 
+### *_index.js_* : 
+ displays the thumbnail of a spectacle<br>
+ **takes 6 prop**:
+ * *name* (string)
+ * *id* (array of objects)
+ * *affiche* ()
+ * *date* ()
+ * *country* (string)
+ * *team* ()
+
+
 ***
 
 ## ThumbnailOldArchive
