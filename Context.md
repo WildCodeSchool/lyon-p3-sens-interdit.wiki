@@ -1,5 +1,3 @@
-# Context:
-
 ### *_FestivalContext.js_*: 
 pass and set the current festival basic informations (_id_, _strapiId_ and _title_)  in order to display the correct festival on the Festival page.
 
