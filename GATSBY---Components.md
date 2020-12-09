@@ -1,15 +1,8 @@
-# Context:
-
-### *_FestivalContext.js_*:
-
-### *_LanguageContext.js_*:
-
-### *_LanguageProvider.js_*:
+# [Context](https://github.com/WildCodeSchool/lyon-p3-sens-interdit/wiki/Context)
 
 
-***
 
-# Globals:
+# [Globals]()
 
 ***
 ## Articles
@@ -112,7 +105,7 @@
 ## ThumbnailOldArchive
 
 ***
-# Specifics:
+# [Specifics]()
 
 ***
 
@@ -267,3 +260,7 @@
 ## Webradio
 
 ### *_index.js_* :
+
+***
+
+# [Pages]()
