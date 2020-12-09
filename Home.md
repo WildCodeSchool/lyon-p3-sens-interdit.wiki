@@ -6,7 +6,7 @@ Here you will find all the resources to maintain and administer this project.
 This project is composed of a Gatsby app for the front and a Strapi app for the api; we use GraphQL to link both. For more information on how this connexion works, see the strapi documentation about [how to build a Gatsby/Strapi blog](https://strapi.io/blog/build-a-static-blog-with-gatsby-and-strapi).
 
 ***
-## [The Gatsby App components](https://github.com/WildCodeSchool/lyon-p3-sens-interdit/wiki/Components)
+## [The Gatsby App components](https://github.com/WildCodeSchool/lyon-p3-sens-interdit/wiki/GATSBY---Components)
 
 ***
 
