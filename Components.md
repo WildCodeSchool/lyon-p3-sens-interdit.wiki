@@ -11,7 +11,12 @@
 
 # Globals:
 
-### *_Articles.js_* : 
+***
+## Articles
+
+### *_Article.js_* : 
+
+***
 
 ## Calendar
 
@@ -21,9 +26,9 @@
 
 ### *_SpectacleCalendar.js_* :
 
-### *_SpectacleDate.js_* :
+### *_SpectacleDate.js_* : 
 
-### *_Calendar_* :
+***
 
 ## Carousel
 
@@ -50,11 +55,15 @@
  * _displayed_ (boolean) determines if RedTitleCard is displayed over the slider(true) or not (false). This prop comes from **ImageCarousel**.
  * _title_ (string) This prop comes from **ImageCarousel**.
 
-### *_RedTitleCardOld.js_* :
+### *_RedTitleCardOld.js_* : 
+
+***
 
 ## CarouselOldArchive
 
 ### *_ImageCarouselOldArchives.js_* : 
+
+***
 
 ## DisplayTabMenu
 
@@ -63,10 +72,13 @@
  * *image* (string) the url for the src of the image
  * *title* (string)
 
-
 ### *_TabMenuContent.js_* : 
 
-### *_Layout_* : 
+***
+
+## Layout
+
+***
 
 ## SocialSharing
 
@@ -78,7 +90,9 @@
 
 ### *_Twitter.jsx_* :
 
-##TabSystems
+***
+
+## TabSystems
 
 ### *_TabSystemContent.js_* : 
 
@@ -87,18 +101,32 @@
  **takes 1 prop**:
  * *imageContent* (array of objects)
 
+### *_TabSystemHOldArchive.js_* : 
 
-### *_Thumbnail_* :
+***
 
-### *_TabSystemHOldArchive_* : 
+## Thumbnail 
+
+***
+
+## ThumbnailOldArchive
 
 ***
 # Specifics:
 
+***
+
 ## Archive
 
-### *__* : 
+### *_FestivalPoster.js_* : 
 
+### *_FilterBySelect.js_* : 
+
+### *_index.jsx_* : 
+
+***
+
+### *_Association_* : 
 
 ### *_Festival_* :
 
