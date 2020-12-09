@@ -141,9 +141,9 @@ A copy of RedTitleCard in terms of logic, adapted for the spectacle from the Wor
  * *country* (string)
  * *team* ()
 
-
 ***
 
 ## ThumbnailOldArchive
+
 
 ***
