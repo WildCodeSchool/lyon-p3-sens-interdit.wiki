@@ -126,20 +126,144 @@
 
 ***
 
-### *_Association_* : 
+## Association 
 
-### *_Festival_* :
+### *_index.js_* : 
 
-### *_Footer_* :
+***
 
-### *_Header_* :
+## Condition
 
-### *_Homepage_* :
+### *_index.js_* :
 
-### *_HorsScene_* :
+***
+## Diffusion
 
-### *_Programme_* :
+### *_index.js_* :
 
-### *_Spectacle_* :
+***
 
-### *_Transmission_* :
+## Festival
+
+### *_index.js_* :
+
+***
+
+## Footer 
+
+### *_AddressList.js_* : 
+
+### *_index.js_* :
+
+### *_ListLink.js_* :
+
+### *_Newsletter.js_* :
+
+***
+## Generique
+
+### *_index.js_* :
+
+***
+
+## Header
+
+### *_Edition.js_* :
+
+### *_FrEn.js_* :
+
+### *_index.js_* :
+
+### *_Logo.js_* :
+
+### *_Navbar.js_* :
+
+### *_NewsletterBtn.js_* :
+
+### *_SearchBar.js_* :
+
+### *_SocialNetwork.js_* :
+
+### *_Ticketing.js_* :
+
+***
+
+## Homepage
+
+### *_index.js_* :
+
+***
+## HorsScene
+
+### *_index.js_* :
+
+***
+
+## Mention
+
+### *_index.js_* :
+
+***
+
+## NewsPage
+
+### *_index.js_* :
+
+***
+
+## Partners
+
+### *_index.js_* :
+
+### *_PartnerBlock.js_* :
+
+***
+
+## Programme
+
+### *_FilterTab.js_* :
+
+### *_index.js_* :
+
+***
+
+## Search
+
+### *_index.js_* :
+
+### *_Result.js_* :
+
+***
+
+## SearchInput
+
+### *_index.js_* :
+
+***
+
+## Sitemap
+
+### *_index.js_* :
+
+***
+
+## Spectacle
+
+### *_SpectacleInfos.js_* :
+
+***
+## SpectacleOldArchive
+
+### *_SpectacleInfosOldArchive.js_* :
+
+***
+
+## Transmission
+
+### *_index.js_* :
+
+***
+
+## Webradio
+
+### *_index.js_* :
