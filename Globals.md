@@ -3,26 +3,57 @@ These are general components used in two or more pages.
 ***
 ## Articles
 
-### *_Article.js_* : 
+### *_Article.js_* : <br>
+Used in _src/templates/article.js_ and _specifics/NewsPage/indexjs_ <br>
+This component is used to display **both** a preview and a full article depending on what page you are looking. On the "news" page, the overflow is hidden and clicking on the article component leads to the full display of the article. On the article page itself, the overflow is normal and the link is de-activated<br>
+**takes 3 props:** <br>
+* _article_ (object) the complete article that will be displayed
+* _textOverFlow_ (boolean) wether or not the text is displayed entirely (false) or partially hidden (true)
+* _linkStatus_ (boolean) wether or not the link is activated (true) or not (false)
 
 ***
 
 ## Calendar
 
-### *_CalendarLarge.js_* : 
+### *_CalendarLarge.js_* : <br>
+Used in "_globals/Calendar/SpectacleCalendar.js_", "_specifics/Festival/index.js_", "_specifics/Programme/index.js_" and "_specifics/HorsScene/index.js_"<br>
+**takes 1 prop:** <br>
+* _dateSetter_ (function) the function filter the content that wil be displayed by the calendar
 
-### *_CalendarOneDay.js_* : 
+### *_CalendarOneDay.js_* : <br>
+Used in _globals/Calendar/CalendarLarge.js_ and _globals/Calendar/SpectacleDate.js_<br>
+**takes 5 props:**<br>
+* _key_ (function)
+* _day_ (function)
+* _num_ (function)
+* _month_ (function)
+* _date_ (function)
 
-### *_SpectacleCalendar.js_* :
+### *_SpectacleCalendar.js_* :<br>
+Used in _templates/spectacle.js_<br>
+**takes 1 prop:**
+* _spectacle_ (object) spectacle datas
 
 ### *_SpectacleDate.js_* : 
+Used in _templates/spectacle.js_<br>
+**takes 10 props**<br>
+* _key_ (function)
+* _day_ (function)
+* _num_ (function)
+* _month_ (function)
+* _date_ (function)
+* _place_ (string) data on where the spectacle takes place
+* _horaire_ (function) function formating the date the spectacle takes place
+* _reservationLink_ (string) url to the ticketting page
+* _activeModalId_ (int) the id of the modal that will be opened on click
+* _setActiveModalId_ (function)
 
 ***
 
 ## Carousel
 
 ### *ImageCarousel.js* <br>
- uses [react-responsive-carousel](https://www.npmjs.com/package/react-responsive-carousel) as a base with custom options : <br>
+Uses [react-responsive-carousel](https://www.npmjs.com/package/react-responsive-carousel) as a base with custom options : <br>
 `<Carousel`<br>
        `autoPlay={true}` <br>
        `infiniteLoop={true}`<br>
@@ -35,16 +66,20 @@ These are general components used in two or more pages.
  * _displayed_ (boolean) determines if RedTitleCard is displayed over the slider(true) or not (false). This prop is passed down to **RedTitleCard**.
  * _title_ (string) This prop is passed down to **RedTitleCard**.
  * _images_ (array of objects) contains one or more images to be displayed in the slider
+ * _booking_ (string) url to the ticketting page. This prop is passed down to **RedTitleCard**.
  * ~~_isLoading_ (boolean) determines if ImageCarousel displays the loading placeholder (true) or the images from the API call datas (false)~~ Using GraphQL renders this obsolete.
  *
 
 ### _RedTitleCard.js_ :
- when displayed, shows a red rectangle above the carousel/slider with informations related to the page <br>
- **takes 2 props**:
+When displayed, shows a red rectangle above the carousel/slider with informations related to the page <br>
+**takes 2 props**:
  * _displayed_ (boolean) determines if RedTitleCard is displayed over the slider(true) or not (false). This prop comes from **ImageCarousel**.
  * _title_ (string) This prop comes from **ImageCarousel**.
+ * _country_ (string) 
+ * _booking_ (string)
 
-### *_RedTitleCardOld.js_* : 
+### *_RedTitleCardOld.js_* : <br>
+A copy of RedTitleCard in terms of logic, adapted for the spectacle from the Wordpress website.
 
 ***
 
