@@ -35,7 +35,7 @@ Used in _templates/spectacle.js_<br>
 * _spectacle_ (object) spectacle datas
 
 ### *_SpectacleDate.js_* : 
-Used in _templates/spectacle.js_<br>
+Used in "_templates/spectacle.js_"<br>
 **takes 10 props**<br>
 * _key_ (function)
 * _day_ (function)
@@ -85,7 +85,8 @@ A copy of RedTitleCard in terms of logic, adapted for the spectacle from the Wor
 
 ## CarouselOldArchive
 
-### *_ImageCarouselOldArchives.js_* : 
+### *_ImageCarouselOldArchives.js_* : <br>
+A copy of ImageCarouse in terms of logic, adapted for the spectacle from the Wordpress website.
 
 ***
 
@@ -97,10 +98,16 @@ A copy of RedTitleCard in terms of logic, adapted for the spectacle from the Wor
  * *title* (string)
 
 ### *_TabMenuContent.js_* : 
+Used in "_globals/DisplayTabMenu/DisplayTabMenu.js_"
+**takes all the props from DisplayTabMenu.js**
 
 ***
 
 ## Layout
+
+### _index.js_ : <br>
+This is a layout component following the [Gatsby model for general layouts](https://www.gatsbyjs.com/docs/layout-components/).
+It wraps around the main component and display at all time the _Header_, _SharingBox_ (contextual share links), _Footer_, _SearchInput_, _Overlay_. It also wraps every other components inside the _LanguageProvider_ for the language selection.
 
 ***
 
