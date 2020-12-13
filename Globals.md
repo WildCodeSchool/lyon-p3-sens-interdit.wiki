@@ -1,4 +1,4 @@
-These are general components used in two or more pages.
+These are general components used at least in two pages or more.
 
 ***
 ## Articles
@@ -105,19 +105,32 @@ Used in "_globals/DisplayTabMenu/DisplayTabMenu.js_"
 
 ## Layout
 
-### _index.js_ : <br>
+### *_index.js_* : <br>
 This is a layout component following the [Gatsby model for general layouts](https://www.gatsbyjs.com/docs/layout-components/).
 It wraps around the main component and display at all time the _Header_, _SharingBox_ (contextual share links), _Footer_, _SearchInput_, _Overlay_. It also wraps every other components inside the _LanguageProvider_ for the language selection.
 
 ***
 
+## Overlay
+
+### *_index.js_* : <br>
+Used in "_globals/Layout/index.js_"
+This component is used for the responsive. It displays the navbar for small screens.
+**takes 2 props**:
+ * *showOverlay* (boolean)
+ * *setShowOverlay* (function)
+
+
+***
+
 ## SocialSharing
 
-### *_Facebook.jsx_* :
+### *_Facebook.jsx_* : 
 
 ### *_Share.jsx_* :
 
 ### *_SharingBox.jsx_* :
+This component displays the other three in that folder. Each one shares the page the user is currently on with the appropriate social network.
 
 ### *_Twitter.jsx_* :
 
@@ -126,13 +139,18 @@ It wraps around the main component and display at all time the _Header_, _Sharin
 ## TabSystems
 
 ### *_TabSystemContent.js_* : 
+**takes 2 props**:
+ * *tab* (object) the content to be displayed
+ * *DisplayPicture* (function)
 
 ### *_TabSystemH/TabSystemV_* :
+Used in numerous components that display administrable components.
  displays all the titles of sections from a page, but only the content of the selected title<br>
  **takes 1 prop**:
  * *imageContent* (array of objects)
 
 ### *_TabSystemHOldArchive.js_* : 
+A copy of TabSystemH/V in terms of logic, adapted for the spectacle from the Wordpress website.
 
 ***
 
