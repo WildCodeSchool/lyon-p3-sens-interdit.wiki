@@ -21,10 +21,12 @@ This project is composed of a Gatsby app for the front and a Strapi app for the 
 
 ***
 
-## Dependencies:
-* [Axios](https://www.npmjs.com/package/axios)
+## Apps & dependencies:
 * [Gatsby JS](https://www.gatsbyjs.com/)
+* [Graphql](https://www.npmjs.com/package/graphql)
+* [react-markdown](https://www.npmjs.com/package/react-markdown)
 * [react-responsive-carousel](https://www.npmjs.com/package/react-responsive-carousel)
+* [react-youtube](https://www.npmjs.com/package/react-youtube)
 * [Strapi](https://strapi.io/)
 
 
