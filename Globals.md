@@ -161,10 +161,10 @@ A copy of TabSystemH/V in terms of logic, adapted for the spectacle from the Wor
  **takes 6 prop**:
  * *name* (string)
  * *id* (array of objects)
- * *affiche* ()
- * *date* ()
+ * *affiche* (string)
+ * *date* (string)
  * *country* (string)
- * *team* ()
+ * *team* (string)
 
 ***
 
@@ -175,9 +175,8 @@ A copy of TabSystemH/V in terms of logic, adapted for the spectacle from the Wor
  **takes 5 prop**:
  * *name* (string)
  * *id* (array of objects)
- * *affiche* ()
+ * *affiche* (string)
  * *country* (string)
- * *team* ()
-
+ * *team* (string)
 
 ***
